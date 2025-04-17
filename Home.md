@@ -1,1 +1,1 @@
-Welcome to the test-wiki2 wiki!
+Welcome to the Dellinger repository wiki!
