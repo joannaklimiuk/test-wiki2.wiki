@@ -61,6 +61,7 @@ releases:
     cve: CVE-2018-5729
   - already_fixed: true
     cve: CVE-2018-5730
+  krb5-1.22-final: No CVEs
 
 ```
 
