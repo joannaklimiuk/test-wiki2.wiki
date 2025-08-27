@@ -11,7 +11,8 @@ For example, `v1.2.3-01-Intel` would change to `v1.2.3-02-Intel` for a new relea
 
 # Intel Version Number Location
 To observe the change required to include Intel's suffix, please refer to the following commits: \
-[7add52d3ed2eb9ce542f8c223702a017f3eb7a0d](https://github.com/joannaklimiuk/test-wiki2/commit/7add52d3ed2eb9ce542f8c223702a017f3eb7a0d)
+[4ad1de9e2c1d0dc0ffade675020c2abf69f4d552](https://github.com/joannaklimiuk/test-wiki2/commit/4ad1de9e2c1d0dc0ffade675020c2abf69f4d552)  
+[032c4e8ac84606d5959a9e95e3481933eb479f47](https://github.com/joannaklimiuk/test-wiki2/commit/032c4e8ac84606d5959a9e95e3481933eb479f47)
 
 
 # Embedding the Intel Version Number
